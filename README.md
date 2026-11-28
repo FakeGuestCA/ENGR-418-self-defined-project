@@ -13,7 +13,8 @@ The resulting visualization allows tracks from different musical genres to be ex
 
 # 2. Directory Description
 1. `notebooks/`: Contains the Jupyter notebook used for data inspection, preprocessing, dimensionality reduction, and visualization.
-2. `spotify dataset/`: Contains the Spotify dataset used by the Jupyter notebook.
+2. `plots/`: Contains the PNG file of the PCA, UMAP, and t-SNE plots.
+3. `spotify dataset/`: Contains the Spotify dataset used by the Jupyter notebook.
 
 # 3. Dataset
 The project uses the [Spotify Tracks Dataset](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset), originally obtained from Kaggle.
@@ -56,6 +57,9 @@ The PCA and UMAP visualizations also include an animation that gradually reveals
 The three principal components retain 67.2% of the total variance in the original eight audio features. This indicates that a substantial portion of the information in the original dataset is preserved in the three-dimensional representation, while approximately 32.8% is lost during dimensionality reduction.
 
 The resulting visualization provides a linear representation of the dataset, allowing the distribution and overlap of tracks across the six selected genres to be explored.
+
+An PNG of the PCA plot can be seen below:
+![PCA plot](https://github.com/FakeGuestCA/ENGR-418-self-defined-project/blob/main/plots/pca_plot.png?raw=true)
 
 ## 7.2 UMAP Results
 The UMAP visualization provides a nonlinear representation of the Spotify tracks based on their audio features. This three-dimensional embedding allows potential groupings and similarities between tracks to be explored.
