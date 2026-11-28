@@ -12,10 +12,19 @@ Three dimensionality reduction techniques are implemented and compared:
 The resulting visualization allows tracks from different musical genres to be explored and compared based on their audio characteristics.
 
 # 2. Directory Description
-
+1. `notebooks/`: Contains the Juypter notebook for the Spotify dataset dimension reduction.
+2. `spotify dataset/`: Contains the Spotify dataset used in the Juypter notebook.
 
 
 # 3. Dataset
+
+The project uses the [Spotify Tracks Dataset](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset), originally obtained from Kaggle.
+
+The dataset contains Spotify track information, including audio features such as danceability, energyn loudness, speechiness, acousticness, instrumentalness, liveness, and tempo.
+
+A copy of `dataset.csv` is provided in the `spotify dataset/` directory of this repository.
+
+Note that an account may be required to access the original Kaggle datset. Refer to its original source for dataset licensing and usage terms.
 
 # 4. Methodology
 
