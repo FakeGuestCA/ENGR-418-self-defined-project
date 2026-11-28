@@ -53,25 +53,31 @@ The PCA and UMAP visualizations also include an animation that gradually reveals
 
 # 7. Results
 ## 7.1 PCA Results
-The three principal components retain 67.2% of the total variance in the original eight audio features. This indicates that a substantial portion of the information in the original dataset is preserved in the three-dimensional representation. However, some information is lost during dimensionality reduction.
+The three principal components retain 67.2% of the total variance in the original eight audio features. This indicates that a substantial portion of the information in the original dataset is preserved in the three-dimensional representation, while approximately 32.8% is lost during dimensionality reduction.
 
 The resulting visualization provides a linear representation of the dataset, allowing the distribution and overlap of tracks across the six selected genres to be explored.
 
 ## 7.2 UMAP Results
 The UMAP visualization provides a nonlinear representation of the Spotify tracks based on their audio features. This three-dimensional embedding allows potential groupings and similarities between tracks to be explored.
 
-Of particular interest is the extent to which tracks belonging to the same genre appear near one another (such as "industrial" in light blue and "synth-pop" in red), and the degree of overlap between different genres (such as "tango" in orange and "indie" in purple). These patterns provide insight into how musical genres relate to one another based on their numerical audio characteristics.
+One observation is the proximity between certain genres, such as industrial (light blue) and synth-pop, suggesting similarities in their audio feature representations. On the other hand, genres such as tango (orange) and indie (purple) show some degree of overlap, indicating that tracks from different genres can share similar audio characteristics.
+
+These patterns demonstrate how UMAP can reveal potential relationships between musical genres that may not be as apparent when examining the original eight-dimensional feature space.
 
 ## 7.3 t-SNE Results
 The t-SNE visualization provides another nonlinear representation of the dataset, with an emphasis on preserving local similarities between tracks.
 
-The resulting distribution can be examined for clusters of nearby tracks and potential separation between genres. For example, new-age (blue) can be seen fairly separated between the other genres, while the other genres such as salsa (green), synth-pop (red), and indie (purple) are clustered together. Comparing this visualization with UMAP also provides an opportunity to observe how different nonlinear dimensionality reduction techniques repesent the same dataset.
+One noticeable observation is that new-age (blue) appears relatively separated from the other genres. This suggests that the selected new-age tracks may have audio feature characteristics that differ from those of the other genres. In contrast, genres such as salsa (green), synth-pop (red), and indie (purple) appear more closely grouped together, indicating potential similarities in their audio feature representations.
+
+Comparing this visualization with UMAP also demonstrates how different nonlinear dimensionality reduction techniques can produce different representations of the same dataset.
 
 # 8. Comparison and Discussion
 The three dimensionality reduction techniques provide different representations of the same standardized Spotify audio features.
 
-PCA offers a linear representation that retains 67.2% of the original dataset's variance across three components. UMAP and t-SNE use nonlinear approaches to represent relationships between tracks, with UMAP considering broader neighbourhood structure and t-SNE emphasizing local similarities.
+PCA offers a linear representation that retains 67.2% of the original dataset's variance across three components. UMAP and t-SNE use nonlinear approaches to represent relationships between tracks, with UMAP considering neighbourhood structure and t-SNE emphasizing local similarities.
 
-Comparing the resulting visualizations helps illustrate how the choice of dimensionality reduction technique influences the representation of the dataset. However, the apparent separation or clustering of genres should be interpreted cautiously, as the visualizations alone do not establish how accurately the genres can be distinguished.
+The resulting visualizations demonstrate that different dimensionality reduction techniques can reveal different patterns within the same dataset. For example, the t-SNE visualization shows a relatively distinct grouping of new-age tracks, while UMAP reveals potential similarities and overlap between other genres, such as industrial and synth-pop.
 
-In short, this project demonstrates how dimensionality reduction can be used to explore high-dimensional music data and visualize potential relationships between tracks using different approaches.
+However, these visualizations should be interpreted carefully. The apparent separation or clustering of genres does not necessarily establish how accurately the genres can be distinguished. Additionally, the embeddings do not preserve every relationship present in the original feature space.
+
+In short, this project demonstrates how dimensionality reduction can be used to explore high-dimensional music data, potential relationships between tracks, and visualize similarities between tracks using different approaches.
