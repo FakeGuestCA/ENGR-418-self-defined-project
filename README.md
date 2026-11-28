@@ -27,8 +27,37 @@ A copy of `dataset.csv` is provided in the `spotify dataset/` directory of this 
 Note that an account may be required to access the original Kaggle datset. Refer to its original source for dataset licensing and usage terms.
 
 # 4. Methodology
+The notebook follows these main steps:
+1. Data Inspection: Examine the dataset structure, identify duplicate tracks, and investigate the selected audio features.
+2. Data Preparation: Consolidate duplicate track entries, select six musical genres, and create a balanced sample of 100 tracks per genre.
+3. Feature Standardization: Standardize enight selected audio features using `StandardScaler`.
+4. Dimensionality Reduction: Apply PCA, UMAP, and t-SNE to reduce the standardized feature matrix into three dimensions.
+5. Visualization: Generate interactive 3D scatter plots using Ploty to explore track distributions and potential genre groupings.
+
+Note that a fixed random seed of 42 is used where applicable to improve reproducibility.
 
 # 5. Running the Notebook
+The notebook is designed to run using Google Colab.
+1. Clone or download this repository.
+2. Open `notebooks/SpotifyData.ipynb` in Google Colab.
+3. Download the spotify dataset `dataset.csv` from the repository's `spotify dataset/` directory or the Kaggle link provided above.
+4. Upload dataset.csv to the Colab runtime when prompted by the notebook's setup instructions.
+5. Run the notebook cells from beginning to end.
+
+The notebook installs the UMAP dependency and imports the remaining required libraries (NumPy, Pandas, Ploty, Scikit-learn).
+
+Note that the dataset must be uploaded to the Colab runtime using the filename `dataset.csv` so that it can be loaded from `/content/dataset.csv`
 
 # 6. Visualization
+The notebook generates interactive three-dimensional visualizations for each dimensionality reduction technique. Tracks are coloured-coded according to their selected genre, and additional track information can be viewed by hovering over each individual points.
 
+The PCA and UMAP visualizations also include an animation that gradually reveals the third dimension.
+
+# 7. Results
+## 7.1 PCA Results
+
+## 7.2 UMAP Results
+
+## 7.3 t-SNE Results
+
+# 8. Comparison and Discussion
