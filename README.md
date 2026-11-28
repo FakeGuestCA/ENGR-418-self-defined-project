@@ -2,19 +2,24 @@
 # Spotify Music Dataset: Dimensionality Reduction
 ## Group 27: Trevor Wu, Fortune Olawale, Nate Katzer
 # 1. Project Overview
+This project explores dimensionality reduction techniques using Spotify track data. The objective is to reduce a collection of audio features into three dimensions and visualize relationships and similarities between tracks using interactive 3D scatter plots.
 
-# 2. Objectives
+Three dimensionality reduction techniques are implemented and compared:
+1. Principal Component Analysis (PCA): A linear technique that identifies directions of maximum variance in the data.
+2. Uniform Manifold Approximation and Projection (UMAP): A nonlinear technique that attempts to preserve local and broader data structure.
+3. t-Distributed Stochastic Neighbour Embedding (t-SNE): A nonlinear technique primarily focused on preserving local similarities between data points.
 
-# 3. Model and Dataset
+The resulting visualization allows tracks from different musical genres to be explored and compared based on their audio characteristics.
 
-# 4. Directory Description
+# 2. Directory Description
 
-# 5. Experimental Results
 
-# 6. Results Summary
 
-# 7. Running the Experiments
+# 3. Dataset
 
-# 8. Conclusion
+# 4. Methodology
 
-# 9. Future Work
+# 5. Running the Notebook
+
+# 6. Visualization
+
