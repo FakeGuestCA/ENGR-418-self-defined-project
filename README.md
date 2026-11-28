@@ -58,7 +58,7 @@ The three principal components retain 67.2% of the total variance in the origina
 
 The resulting visualization provides a linear representation of the dataset, allowing the distribution and overlap of tracks across the six selected genres to be explored.
 
-An PNG of the PCA plot can be seen below:
+Picture of the PCA plot can be seen below:
 ![PCA plot](https://github.com/FakeGuestCA/ENGR-418-self-defined-project/blob/main/plots/pca_plot.png?raw=true)
 
 ## 7.2 UMAP Results
@@ -68,12 +68,18 @@ One observation is the proximity between certain genres, such as industrial (lig
 
 These patterns demonstrate how UMAP can reveal potential relationships between musical genres that may not be as apparent when examining the original eight-dimensional feature space.
 
+Picture of the UMAP plot can be seen below:
+![UMAP plot](https://github.com/FakeGuestCA/ENGR-418-self-defined-project/blob/main/plots/umap_plot.png?raw=true)
+
 ## 7.3 t-SNE Results
 The t-SNE visualization provides another nonlinear representation of the dataset, with an emphasis on preserving local similarities between tracks.
 
 One noticeable observation is that new-age (blue) appears relatively separated from the other genres. This suggests that the selected new-age tracks may have audio feature characteristics that differ from those of the other genres. In contrast, genres such as salsa (green), synth-pop (red), and indie (purple) appear more closely grouped together, indicating potential similarities in their audio feature representations.
 
 Comparing this visualization with UMAP also demonstrates how different nonlinear dimensionality reduction techniques can produce different representations of the same dataset.
+
+Picture of the t-SNE plot can be seen below:
+![t-SNE plot](https://github.com/FakeGuestCA/ENGR-418-self-defined-project/blob/main/plots/t-sne_plot.png?raw=true)
 
 # 8. Comparison and Discussion
 The three dimensionality reduction techniques provide different representations of the same standardized Spotify audio features.
