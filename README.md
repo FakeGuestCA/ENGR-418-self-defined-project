@@ -12,8 +12,8 @@ Three dimensionality reduction techniques are implemented and compared:
 The resulting visualization allows tracks from different musical genres to be explored and compared based on their audio characteristics.
 
 # 2. Directory Description
-1. `notebooks/`: Contains the Jupyter notebook for the Spotify dataset dimensionality reduction.
-2. `spotify dataset/`: Contains the Spotify dataset used in the Jupyter notebook.
+1. `notebooks/`: Contains the Jupyter notebook used for data inspection, preprocessing, dimensionality reduction, and visualization.
+2. `spotify dataset/`: Contains the Spotify dataset used by the Jupyter notebook.
 
 # 3. Dataset
 The project uses the [Spotify Tracks Dataset](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset), originally obtained from Kaggle.
@@ -47,7 +47,7 @@ The notebook installs the UMAP dependency and imports the remaining required lib
 **Note** that the dataset must be uploaded to the Colab runtime using the exact filename `dataset.csv` so that it can be loaded from `/content/dataset.csv`
 
 # 6. Visualization
-The notebook generates interactive three-dimensional visualizations for each dimensionality reduction technique. Tracks are colour-coded according to their selected genre, and additional track information can be viewed by hovering over each individual point.
+The notebook generates interactive three-dimensional visualizations for each dimensionality reduction technique. Tracks are colour-coded according to their selected genre, and additional track information can be viewed by hovering over individual points.
 
 The PCA and UMAP visualizations also include an animation that gradually reveals the third dimension.
 
@@ -60,7 +60,7 @@ The resulting visualization provides a linear representation of the dataset, all
 ## 7.2 UMAP Results
 The UMAP visualization provides a nonlinear representation of the Spotify tracks based on their audio features. This three-dimensional embedding allows potential groupings and similarities between tracks to be explored.
 
-One observation is the proximity between certain genres, such as industrial (light blue) and synth-pop, suggesting similarities in their audio feature representations. On the other hand, genres such as tango (orange) and indie (purple) show some degree of overlap, indicating that tracks from different genres can share similar audio characteristics.
+One observation is the proximity between certain genres, such as industrial (light blue) and synth-pop (red), suggesting similarities in their audio feature representations. On the other hand, genres such as tango (orange) and indie (purple) show some degree of overlap, indicating that tracks from different genres can share similar audio characteristics.
 
 These patterns demonstrate how UMAP can reveal potential relationships between musical genres that may not be as apparent when examining the original eight-dimensional feature space.
 
